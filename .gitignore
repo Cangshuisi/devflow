@@ -1,0 +1,5 @@
+src/config/settings.yaml
+output/
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,55 @@
+# DevFlow Configuration Template
+# Copy this file to settings.yaml and fill in your values.
+# settings.yaml is git-ignored.
+
+# --- Model Provider ---
+# Supported: claude, openai, mimo, deepseek
+provider: claude
+
+# --- API Keys (use env vars in production) ---
+api_keys:
+  anthropic: "your-anthropic-api-key"
+  openai: "your-openai-api-key"
+  mimo: "your-mimo-api-key"
+  deepseek: "your-deepseek-api-key"
+
+# --- Model Settings ---
+models:
+  planner:
+    provider: claude
+    model: "claude-sonnet-4-6"
+    max_tokens: 4096
+    temperature: 0.2
+
+  coder:
+    provider: claude
+    model: "claude-sonnet-4-6"
+    max_tokens: 8192
+    temperature: 0.1
+
+  reviewer:
+    provider: claude
+    model: "claude-sonnet-4-6"
+    max_tokens: 4096
+    temperature: 0.1
+
+  tester:
+    provider: claude
+    model: "claude-sonnet-4-6"
+    max_tokens: 4096
+    temperature: 0.1
+
+# --- Workflow Settings ---
+workflow:
+  max_retries: 3
+  auto_fix: true
+  require_review_pass: true
+
+# --- Default Tech Stack ---
+default_tech_stack: "Spring Boot 3 + MyBatis-Plus + MySQL"
+
+# --- Output Settings ---
+output:
+  format: markdown
+  directory: ./output
+  save_artifacts: true
